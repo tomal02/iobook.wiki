@@ -12,7 +12,13 @@ The official meeting part was brief and Alex offered to help us with any problem
 
 ### Stand-up
 
-The standup was this morning was quick, I think the fastest we've had. I briefed Lilly and Boris on the meeting with Alex and the task we were set. Then Tom walked us through the progress we'd made with the GitHub authentication since meeting with Alex 30 minutes earlier( we're *almost* there, damn good progress in the time!). Following this we decided to remain in our teams from the day before. Tom, Boris and Jordan decided to work on getting the user id of the currently signed in user as a foreign key in the post table and maybe continue work on the GitHub authentication. Ifrah, Lilly and I decided to work on the post and navbar CSS. 
+The standup was this morning was quick, I think the fastest we've had. 
+
+- I briefed Lilly and Boris on the meeting with Alex and the task we were set.  
+
+- Tom walked us through the progress we'd made with the GitHub authentication since meeting with Alex 30 minutes earlier( we're *almost* there, damn good progress in the time!). 
+
+- We decided to remain in our teams from the day before. Tom, Boris and Jordan decided to work on getting the user id of the currently signed in user as a foreign key in the post table and maybe continue work on the GitHub authentication. Ifrah, Lilly and I decided to work on the post and navbar CSS. 
 
 
 ### Retro
@@ -23,6 +29,10 @@ We briefed each other on how our group work went for the day:
 
 - Tom, Boris and Jordan had a pretty good day of work as they completed a pretty big part of our MVP, adding user id to posts. It wasn't exactly s foreign key in the posts table but it was a really clever solution, they added a column to the table called user_id and assigned the value to the id of the currently signed in user!
 
-After the catch up we discussed tasks for tomorrow and added some new ones to our trello board. We decided to start at 10:30am tomorrow then Jordan "did the thing" with Siri and he was assigned Scrum master duties and Ifrah will be our scribe.
+- We discussed tasks for tomorrow and added some new ones to our trello board. 
+
+- We decided to start at 10:30am tomorrow.
+
+- Jordan "did the thing" with Siri and he was assigned Scrum master duties and Ifrah will be our scribe.
 
 Yes, the length of this **is** ridiculous 🤷🏾 Thank you for hanging on it you did.
